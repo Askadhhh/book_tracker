@@ -15,4 +15,4 @@ Book Tracker — это GUI-приложение для учёта прочит�
 
 ## Запуск
 ```bash
-python book_tracker.py
+python main.py
